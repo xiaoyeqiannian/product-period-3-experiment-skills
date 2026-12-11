@@ -1,0 +1,152 @@
+{
+  "width": 1600,
+  "height": 900,
+  "source_file": "examples/figure_basic/figure.example.json",
+  "entities": 7,
+  "relations": 4,
+  "source_mapping": [
+    {
+      "ref": "s0",
+      "element": "spec:examples/figure_basic/figure.example.json",
+      "source_file": "examples/figure_basic/figure.example.json",
+      "location": "whole file",
+      "kind": "spec",
+      "sha256": "e0d62e33b30be524c3c8ea63842ab5223b3271c5950c461c7cd499e4885f2881"
+    },
+    {
+      "ref": "s1",
+      "element": "Cell",
+      "source_file": "examples/figure_basic/figure.example.json",
+      "location": "",
+      "kind": "entity",
+      "entity_id": "cell_a",
+      "sha256": "e0d62e33b30be524c3c8ea63842ab5223b3271c5950c461c7cd499e4885f2881"
+    },
+    {
+      "ref": "s2",
+      "element": "受体",
+      "source_file": "examples/figure_basic/figure.example.json",
+      "location": "",
+      "kind": "entity",
+      "entity_id": "receptor_a",
+      "sha256": "e0d62e33b30be524c3c8ea63842ab5223b3271c5950c461c7cd499e4885f2881"
+    },
+    {
+      "ref": "s3",
+      "element": "核",
+      "source_file": "examples/figure_basic/figure.example.json",
+      "location": "",
+      "kind": "entity",
+      "entity_id": "nucleus_a",
+      "sha256": "e0d62e33b30be524c3c8ea63842ab5223b3271c5950c461c7cd499e4885f2881"
+    },
+    {
+      "ref": "s4",
+      "element": "Ligand",
+      "source_file": "examples/figure_basic/figure.example.json",
+      "location": "",
+      "kind": "entity",
+      "entity_id": "ligand_a",
+      "sha256": "e0d62e33b30be524c3c8ea63842ab5223b3271c5950c461c7cd499e4885f2881"
+    },
+    {
+      "ref": "s5",
+      "element": "Kinase",
+      "source_file": "examples/figure_basic/figure.example.json",
+      "location": "",
+      "kind": "entity",
+      "entity_id": "kinase_b",
+      "sha256": "e0d62e33b30be524c3c8ea63842ab5223b3271c5950c461c7cd499e4885f2881"
+    },
+    {
+      "ref": "s6",
+      "element": "下游靶标",
+      "source_file": "examples/figure_basic/figure.example.json",
+      "location": "",
+      "kind": "entity",
+      "entity_id": "target_b",
+      "sha256": "e0d62e33b30be524c3c8ea63842ab5223b3271c5950c461c7cd499e4885f2881"
+    },
+    {
+      "ref": "s7",
+      "element": "抑制剂",
+      "source_file": "examples/figure_basic/figure.example.json",
+      "location": "",
+      "kind": "entity",
+      "entity_id": "drug_b",
+      "sha256": "e0d62e33b30be524c3c8ea63842ab5223b3271c5950c461c7cd499e4885f2881"
+    },
+    {
+      "ref": "s8",
+      "element": "结合",
+      "source_file": "examples/figure_basic/figure.example.json",
+      "location": "",
+      "kind": "relation",
+      "relation_kind": "arrow",
+      "sha256": "e0d62e33b30be524c3c8ea63842ab5223b3271c5950c461c7cd499e4885f2881"
+    },
+    {
+      "ref": "s9",
+      "element": "转导",
+      "source_file": "examples/figure_basic/figure.example.json",
+      "location": "",
+      "kind": "relation",
+      "relation_kind": "arrow",
+      "sha256": "e0d62e33b30be524c3c8ea63842ab5223b3271c5950c461c7cd499e4885f2881"
+    },
+    {
+      "ref": "s10",
+      "element": "磷酸化",
+      "source_file": "examples/figure_basic/figure.example.json",
+      "location": "",
+      "kind": "relation",
+      "relation_kind": "arrow",
+      "sha256": "e0d62e33b30be524c3c8ea63842ab5223b3271c5950c461c7cd499e4885f2881"
+    },
+    {
+      "ref": "s11",
+      "element": "抑制",
+      "source_file": "examples/figure_basic/figure.example.json",
+      "location": "",
+      "kind": "relation",
+      "relation_kind": "inhibit",
+      "sha256": "e0d62e33b30be524c3c8ea63842ab5223b3271c5950c461c7cd499e4885f2881"
+    },
+    {
+      "ref": "s12",
+      "element": "细胞/膜",
+      "source_file": "examples/figure_basic/figure.example.json",
+      "location": "",
+      "kind": "legend",
+      "legend_kind": "swatch",
+      "sha256": "e0d62e33b30be524c3c8ea63842ab5223b3271c5950c461c7cd499e4885f2881"
+    },
+    {
+      "ref": "s13",
+      "element": "蛋白/受体",
+      "source_file": "examples/figure_basic/figure.example.json",
+      "location": "",
+      "kind": "legend",
+      "legend_kind": "swatch",
+      "sha256": "e0d62e33b30be524c3c8ea63842ab5223b3271c5950c461c7cd499e4885f2881"
+    },
+    {
+      "ref": "s14",
+      "element": "核/靶标",
+      "source_file": "examples/figure_basic/figure.example.json",
+      "location": "",
+      "kind": "legend",
+      "legend_kind": "swatch",
+      "sha256": "e0d62e33b30be524c3c8ea63842ab5223b3271c5950c461c7cd499e4885f2881"
+    },
+    {
+      "ref": "s15",
+      "element": "10 μm",
+      "source_file": "examples/figure_basic/figure.example.json",
+      "location": "",
+      "kind": "legend",
+      "legend_kind": "scale",
+      "sha256": "e0d62e33b30be524c3c8ea63842ab5223b3271c5950c461c7cd499e4885f2881"
+    }
+  ]
+}

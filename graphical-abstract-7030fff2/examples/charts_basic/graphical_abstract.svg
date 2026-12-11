@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Arial, Helvetica, sans-serif">
+  <!-- 由 make_chart.py 确定性生成；数值标签与轴刻度由源 CSV 计算。示例数据，非正式案例。 -->
+  <g id="layer-background">
+    <rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+    <rect x="90" y="120" width="1470" height="670" fill="#ffffff" stroke="#404040" stroke-width="1.5"/>
+  </g>
+  <g id="layer-entities">
+    <line x1="90" y1="120" x2="90" y2="790" stroke="#404040" stroke-width="1.5"/>
+    <line x1="90" y1="790" x2="1560" y2="790" stroke="#404040" stroke-width="1.5"/>
+    <line x1="84" y1="790.0" x2="90" y2="790.0" stroke="#404040"/>
+    <text x="78" y="795.0" text-anchor="end" font-size="18" fill="#1a1a1a">0</text>
+    <line x1="84" y1="455.0" x2="90" y2="455.0" stroke="#404040"/>
+    <text x="78" y="460.0" text-anchor="end" font-size="18" fill="#1a1a1a">5</text>
+    <line x1="84" y1="120.0" x2="90" y2="120.0" stroke="#404040"/>
+    <text x="78" y="125.0" text-anchor="end" font-size="18" fill="#1a1a1a">10</text>
+  </g>
+  <g id="layer-data">
+    <g data-source-ref="s1">
+      <rect x="141.4" y="575.6" width="264.6" height="214.4" fill="#4472c4" stroke="#2f2f2f" stroke-width="0.5"/>
+      <text x="273.8" y="567.6" text-anchor="middle" font-size="20" fill="#1a1a1a">3.2</text>
+    </g>
+    <g data-source-ref="s2">
+      <rect x="508.9" y="401.4" width="264.6" height="388.6" fill="#4472c4" stroke="#2f2f2f" stroke-width="0.5"/>
+      <text x="641.2" y="393.4" text-anchor="middle" font-size="20" fill="#1a1a1a">5.8</text>
+    </g>
+    <g data-source-ref="s3">
+      <rect x="876.5" y="160.2" width="264.6" height="629.8" fill="#4472c4" stroke="#2f2f2f" stroke-width="0.5"/>
+      <text x="1008.8" y="152.2" text-anchor="middle" font-size="20" fill="#1a1a1a">9.4</text>
+    </g>
+    <g data-source-ref="s4">
+      <rect x="1244.0" y="-20.7" width="264.6" height="810.7" fill="#4472c4" stroke="#2f2f2f" stroke-width="0.5"/>
+      <text x="1376.2" y="-28.7" text-anchor="middle" font-size="20" fill="#1a1a1a">12.1</text>
+    </g>
+  </g>
+  <g id="layer-labels">
+    <text x="800.0" y="52" text-anchor="middle" font-size="40" font-weight="bold" fill="#1a1a1a">示例：分组比较</text>
+    <text x="325.2" y="820.0" text-anchor="middle" font-size="18" fill="#1a1a1a">Control</text>
+    <text x="692.7" y="820.0" text-anchor="middle" font-size="18" fill="#1a1a1a">Dose1</text>
+    <text x="1060.2" y="820.0" text-anchor="middle" font-size="18" fill="#1a1a1a">Dose2</text>
+    <text x="1427.7" y="820.0" text-anchor="middle" font-size="18" fill="#1a1a1a">Dose3</text>
+    <text x="825.0" y="876" text-anchor="middle" font-size="24" fill="#1a1a1a">treatment</text>
+    <text x="28" y="455.0" text-anchor="middle" font-size="24" fill="#1a1a1a" transform="rotate(-90 28 455.0)">value (mg/mL)</text>
+  </g>
+  <g id="layer-legend">
+  </g>
+</svg>

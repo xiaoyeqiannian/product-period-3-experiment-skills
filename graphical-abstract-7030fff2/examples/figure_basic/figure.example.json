@@ -1,0 +1,33 @@
+{
+  "width": 1600,
+  "height": 900,
+  "title": "示例：信号通路单页图形摘要（示例数据，非正式案例）",
+  "panels": [
+    {"id": "a", "label": "(a)", "subtitle": "配体激活受体后信号入核", "x": 40, "y": 120, "w": 740, "h": 620, "source_ref": "s_p1"},
+    {"id": "b", "label": "(b)", "subtitle": "抑制剂阻断激酶→下游靶标", "x": 820, "y": 120, "w": 740, "h": 620, "source_ref": "s_p2"}
+  ],
+  "entities": [
+    {"id": "cell_a", "panel": "a", "kind": "cell", "label": "Cell", "sub": "细胞", "x": 90, "y": 320, "w": 260, "h": 280, "fill": "#4472c4", "stroke": "#2f528f", "source_ref": "s1"},
+    {"id": "receptor_a", "panel": "a", "kind": "membrane", "label": "受体", "x": 90, "y": 300, "w": 260, "h": 90, "fill": "#ed7d31", "stroke": "#c55a11", "source_ref": "s2"},
+    {"id": "nucleus_a", "panel": "a", "kind": "nucleus", "label": "核", "x": 170, "y": 500, "w": 100, "h": 90, "fill": "#7030a0", "stroke": "#4b2e83", "source_ref": "s3"},
+    {"id": "ligand_a", "panel": "a", "kind": "protein", "label": "Ligand", "x": 60, "y": 180, "w": 90, "h": 70, "fill": "#548235", "stroke": "#375623", "source_ref": "s4"},
+    {"id": "kinase_b", "panel": "b", "kind": "protein", "label": "Kinase", "x": 900, "y": 300, "w": 110, "h": 90, "fill": "#ed7d31", "stroke": "#c55a11", "source_ref": "s5"},
+    {"id": "target_b", "panel": "b", "kind": "generic", "label": "下游靶标", "x": 1160, "y": 280, "w": 240, "h": 130, "fill": "#7030a0", "stroke": "#4b2e83", "source_ref": "s6"},
+    {"id": "drug_b", "panel": "b", "kind": "protein", "label": "抑制剂", "x": 900, "y": 500, "w": 110, "h": 80, "fill": "#c55a11", "stroke": "#7f3f00", "source_ref": "s7"}
+  ],
+  "relations": [
+    {"id": "r1", "panel": "a", "kind": "arrow", "from": "ligand_a", "to": "receptor_a", "label": "结合", "source_ref": "s8"},
+    {"id": "r2", "panel": "a", "kind": "arrow", "from": "receptor_a", "to": "nucleus_a", "label": "转导", "source_ref": "s9"},
+    {"id": "r3", "panel": "b", "kind": "arrow", "from": "kinase_b", "to": "target_b", "label": "磷酸化", "source_ref": "s10"},
+    {"id": "r4", "panel": "b", "kind": "inhibit", "from": "drug_b", "to": "kinase_b", "label": "抑制", "source_ref": "s11"}
+  ],
+  "legend": [
+    {"kind": "swatch", "color": "#4472c4", "label": "细胞/膜", "source_ref": "s12"},
+    {"kind": "swatch", "color": "#ed7d31", "label": "蛋白/受体", "source_ref": "s13"},
+    {"kind": "swatch", "color": "#7030a0", "label": "核/靶标", "source_ref": "s14"},
+    {"kind": "scale", "label": "10 μm", "length": 160, "source_ref": "s15"}
+  ],
+  "captions": [
+    {"text": "（示例规格：所有 source_ref 为示例占位，真实运行须回指来源台账条目）", "source_ref": "s16"}
+  ]
+}

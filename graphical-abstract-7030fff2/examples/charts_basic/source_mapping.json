@@ -1,0 +1,58 @@
+{
+  "kind": "bar",
+  "unit": "mg/mL",
+  "x": "treatment",
+  "y": "value",
+  "series": null,
+  "source_file": "input.csv",
+  "source_mapping": [
+    {
+      "ref": "s0",
+      "element": "table:input.csv",
+      "source_file": "input.csv",
+      "location": "whole file",
+      "kind": "table",
+      "sha256": "ae606fa8792a2a313e5b6f2e802b532773134e0b85b0eecbc229db287d396428"
+    },
+    {
+      "ref": "s1",
+      "element": "value:treatment=Control",
+      "source_file": "input.csv",
+      "location": "row 2, col value",
+      "kind": "data",
+      "value": 3.2,
+      "label": "3.2",
+      "sha256": "ae606fa8792a2a313e5b6f2e802b532773134e0b85b0eecbc229db287d396428"
+    },
+    {
+      "ref": "s2",
+      "element": "value:treatment=Dose1",
+      "source_file": "input.csv",
+      "location": "row 3, col value",
+      "kind": "data",
+      "value": 5.8,
+      "label": "5.8",
+      "sha256": "ae606fa8792a2a313e5b6f2e802b532773134e0b85b0eecbc229db287d396428"
+    },
+    {
+      "ref": "s3",
+      "element": "value:treatment=Dose2",
+      "source_file": "input.csv",
+      "location": "row 4, col value",
+      "kind": "data",
+      "value": 9.4,
+      "label": "9.4",
+      "sha256": "ae606fa8792a2a313e5b6f2e802b532773134e0b85b0eecbc229db287d396428"
+    },
+    {
+      "ref": "s4",
+      "element": "value:treatment=Dose3",
+      "source_file": "input.csv",
+      "location": "row 5, col value",
+      "kind": "data",
+      "value": 12.1,
+      "label": "12.1",
+      "sha256": "ae606fa8792a2a313e5b6f2e802b532773134e0b85b0eecbc229db287d396428"
+    }
+  ]
+}
