@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Arial, Helvetica, sans-serif">
+  <!-- 分层可编辑图形摘要模板。按需编辑，保留层 id。文字用 <text>，可检索。 -->
+  <g id="layer-background">
+    <rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+    <rect x="20" y="20" width="1560" height="860" fill="none" stroke="#d9d9d9" stroke-width="1"/>
+  </g>
+
+  <g id="layer-entities">
+    <!-- 研究对象实体：形状 + 名称标签，data-source-ref 指向来源台账编号 -->
+    <g data-source-ref="s1">
+      <rect x="80" y="180" width="200" height="120" rx="8" fill="#4472c4" stroke="#2f528f" stroke-width="2"/>
+      <text x="180" y="232" text-anchor="middle" font-size="32" fill="#ffffff">Entity A</text>
+      <text x="180" y="272" text-anchor="middle" font-size="20" fill="#cfe0f5">对象 A</text>
+    </g>
+    <g data-source-ref="s2">
+      <rect x="640" y="180" width="200" height="120" rx="8" fill="#ed7d31" stroke="#c55a11" stroke-width="2"/>
+      <text x="740" y="232" text-anchor="middle" font-size="32" fill="#ffffff">Entity B</text>
+      <text x="740" y="272" text-anchor="middle" font-size="20" fill="#fde3cd">对象 B</text>
+    </g>
+  </g>
+
+  <g id="layer-relations">
+    <!-- 关系/箭头：方向 = 因果/通量方向，必须与来源一致 -->
+    <g data-source-ref="s3">
+      <line x1="280" y1="240" x2="630" y2="240" stroke="#404040" stroke-width="3"/>
+      <polygon points="630,240 606,228 606,252" fill="#404040"/>
+      <text x="455" y="222" text-anchor="middle" font-size="20" fill="#404040">作用方向</text>
+    </g>
+  </g>
+
+  <g id="layer-data">
+    <!-- 数据编码：颜色/长度/面积/亮度，数值标签 + 单位 -->
+    <g data-source-ref="s4">
+      <rect x="1020" y="120" width="90" height="180" fill="#548235"/>
+      <text x="1065" y="110" text-anchor="middle" font-size="20">组1</text>
+      <text x="1065" y="320" text-anchor="middle" font-size="22">12.4</text>
+      <rect x="1160" y="180" width="90" height="120" fill="#a9d18e"/>
+      <text x="1205" y="170" text-anchor="middle" font-size="20">组2</text>
+      <text x="1205" y="320" text-anchor="middle" font-size="22">8.1</text>
+    </g>
+  </g>
+
+  <g id="layer-labels">
+    <!-- 面板标题、图注、单位、条件标签 -->
+    <text x="80" y="80" font-size="44" font-weight="bold" fill="#1a1a1a">研究问题 → 方法 → 结果 → 结论</text>
+    <text x="1020" y="80" font-size="22" fill="#595959">图注：核心结果是……，单位 mg/mL，条件 n=3。</text>
+  </g>
+
+  <g id="layer-legend">
+    <!-- 图例、色阶、比例尺 -->
+    <g transform="translate(1020, 400)">
+      <rect x="0" y="0" width="240" height="120" fill="#f7f7f7" stroke="#bfbfbf"/>
+      <rect x="16" y="20" width="20" height="20" fill="#4472c4"/><text x="44" y="35" font-size="18">对象 A</text>
+      <rect x="16" y="48" width="20" height="20" fill="#ed7d31"/><text x="44" y="63" font-size="18">对象 B</text>
+      <rect x="136" y="20" width="20" height="20" fill="#548235"/><text x="164" y="35" font-size="18">高值</text>
+      <rect x="136" y="48" width="20" height="20" fill="#a9d18e"/><text x="164" y="63" font-size="18">低值</text>
+    </g>
+    <line x1="80" y1="800" x2="280" y2="800" stroke="#404040" stroke-width="2"/>
+    <text x="180" y="790" text-anchor="middle" font-size="16">比例尺 100 nm</text>
+  </g>
+</svg>
